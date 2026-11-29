@@ -94,6 +94,84 @@ func create_property(
 	return property
 
 
+func reorder_properties(moved_property: PandoraProperty, new_index: int) -> void:
+	var category_id := moved_property.get_original_category_id()
+	var category := get_category(category_id)
+	if category == null:
+		push_error("Unable to move property - unknown category " + category_id)
+		return
+
+	# Find to which category a property belongs to. Child categories should NOT be
+	# able to reorder parent's properties
+	var properties_ids := _get_category_property_ids(category)
+
+	var old_index := properties_ids.find(moved_property.get_property_id())
+	if old_index == -1:
+		push_error("Unable to move a property not defined by category " + category_id)
+		return
+
+	new_index = clampi(new_index, 0, properties_ids.size() - 1)
+	if new_index == old_index:
+		return
+
+	properties_ids.erase(moved_property.get_property_id())
+	properties_ids.insert(new_index, moved_property.get_property_id())
+
+	var rebuilt := {}
+	for id in _properties:
+		if not properties_ids.has(id):
+			rebuilt[id] = _properties[id]
+	for id in properties_ids:
+		rebuilt[id] = _properties[id]
+	_properties = rebuilt
+
+	var properties_by_category := {}
+	for id in _properties:
+		var p: PandoraProperty = _properties[id]
+		var entry_category_id := p.get_original_category_id()
+		if not properties_by_category.has(entry_category_id):
+			properties_by_category[entry_category_id] = []
+
+		properties_by_category[entry_category_id].append(p)
+
+	for root in _root_categories:
+		_rebuild_property_arrays(root, properties_by_category)
+		_propagate_properties(root)
+
+
+func _get_category_property_ids(category: PandoraCategory) -> Array:
+	return category._properties.filter(
+		func(p: PandoraProperty): return p.get_original_category_id() == category.get_entity_id()
+	).map(func(p: PandoraProperty): return p.get_property_id())
+
+
+func move_property(source: PandoraProperty, target: PandoraProperty, drop_section: DropSection) -> void:
+	if drop_section == DropSection.INSIDE:
+		push_error("Unable to move property inside another property")
+		return
+
+	if source == target:
+		return
+
+	if source.get_original_category_id() != target.get_original_category_id():
+		push_error("Unable to move a property not defined by category " + target.get_original_category_id())
+		return
+
+	var category := get_category(source.get_original_category_id())
+	var target_index := _get_category_property_ids(category).find(target.get_property_id())
+	var new_index := target_index + (1 if drop_section == DropSection.BELOW else 0)
+	reorder_properties(source, new_index)
+
+
+func _rebuild_property_arrays(entity: PandoraEntity, properties_by_category: Dictionary) -> void:
+	entity._properties.assign(properties_by_category.get(entity._id, []))
+	entity._property_map.clear()
+	entity._inherited_properties.clear()
+	if entity is PandoraCategory:
+		for child in entity._children:
+			_rebuild_property_arrays(child, properties_by_category)
+
+
 func regenerate_all_ids() -> void:
 	for category in get_all_categories():
 		regenerate_category_id(category)

@@ -6,6 +6,7 @@ signal inherited_property_selected(category_id: String, property_name: String)
 
 ## called when an original property was selected
 signal original_property_selected(property: PandoraProperty)
+signal property_moved
 
 var _property: PandoraProperty:
 	set(p):
@@ -16,6 +17,8 @@ var _control: PandoraPropertyControl:
 		_control = c
 		_refresh_value.call_deferred()
 var _backend: PandoraEntityBackend
+var _move_up_button: Button
+var _move_down_button: Button
 
 @onready var property_key: LinkButton = %PropertyKey
 @onready var property_key_edit: LineEdit = %PropertyKeyEdit
@@ -43,6 +46,19 @@ func _ready() -> void:
 	regenerate_id_button.pressed.connect(func(): Pandora.regenerate_property_id(_property))
 	delete_property_button.pressed.connect(func(): confirmation_dialog.popup())
 	confirmation_dialog.confirmed.connect(_delete_property)
+	_move_up_button = Button.new()
+	_move_up_button.icon = get_theme_icon("ArrowUp", "EditorIcons")
+	_move_up_button.focus_mode = Control.FOCUS_NONE
+	_move_up_button.tooltip_text = "Move property up"
+	_move_up_button.pressed.connect(_shift_property.bind(-1))
+	_move_down_button = Button.new()
+	_move_down_button.icon = get_theme_icon("ArrowDown", "EditorIcons")
+	_move_down_button.focus_mode = Control.FOCUS_NONE
+	_move_down_button.tooltip_text = "Move property down"
+	_move_down_button.pressed.connect(_shift_property.bind(1))
+	var row := delete_property_button.get_parent()
+	row.add_child(_move_up_button)
+	row.add_child(_move_down_button)
 	_refresh.call_deferred()
 	if _property != null:
 		_set_edit_name_mode(_property.is_original())
@@ -105,6 +121,9 @@ func _refresh(_value: Variant = null) -> void:
 		regenerate_id_button.tooltip_text = "Regenerate property id"
 	delete_property_button.disabled = not _property.is_original()
 	delete_property_button.visible = _property.is_original()
+	var reorderable := _property.is_original()
+	_move_up_button.visible = reorderable
+	_move_down_button.visible = reorderable
 	if delete_property_button.disabled:
 		delete_property_button.tooltip_text = "Inherited property cannot be deleted"
 	else:
@@ -131,3 +150,21 @@ func _control_value_focused() -> void:
 
 func _control_value_unfocused() -> void:
 	pass
+
+
+func _shift_property(delta: int) -> void:
+	if _property == null or not _property.is_original():
+		return
+
+	var rows := get_parent().get_children().filter(
+		func(row: Node) -> bool:
+			var p: PandoraProperty = row.get("_property")
+			return p != null and p.is_original()
+	)
+
+	var new_index := rows.find(self) + delta
+	if new_index < 0 or new_index >= rows.size():
+		return
+
+	_backend.reorder_properties(_property, new_index)
+	property_moved.emit()
