@@ -2,17 +2,44 @@ extends Node
 
 const PandoraEntityScript = preload("res://addons/pandora/model/entity.gd")
 
+## In a running game: script path -> the class create_entity_from_script instantiates for it. Resolving a class
+## (load + two get_script_method_list() calls) costs far more than making the entity, and a project
+## usually asks for the same few category scripts once per entity when its data loads.
+## Not cached in the editor, where a script can change underneath.
+static var _class_cache: Dictionary = {}
+
 
 static func create_entity_from_script(
 	path: String, id: String, name: String, icon_path: String, category_id: String
 ):
-	var clazz = _get_entity_class(path)
+	var entity = _resolve_class(path).new()
+	entity.init_entity(id, name, icon_path, category_id)
+	return entity
+
+
+## Forgets all resolved classes, so the next create_entity_from_script() resolves them again.
+static func clear_class_cache() -> void:
+	_class_cache.clear()
+
+
+## The script to instantiate for path: the script itself when it is a valid PandoraEntity with the right
+## init_entity() signature, else PandoraEntity (with a warning).
+static func _resolve_class(path: String) -> GDScript:
+	var cache := not Engine.is_editor_hint()
+	if cache and _class_cache.has(path):
+		return _class_cache[path]
+	var resolved := _check_class(path)
+	if cache:
+		_class_cache[path] = resolved
+	return resolved
+
+
+static func _check_class(path: String) -> GDScript:
+	var clazz := _get_entity_class(path)
 	var new_method = _find_first_method_of_script(clazz, "init_entity")
 	if not new_method.has("args"):
 		push_warning("ERROR - Pandora is unable to correctly resolve new() method.")
-		var entity = PandoraEntityScript.new()
-		entity.init_entity(id, name, icon_path, category_id)
-		return entity
+		return PandoraEntityScript
 	var expected_method = _find_first_method_of_script(PandoraEntityScript, "init_entity")
 	if new_method["args"].size() != expected_method["args"].size():
 		push_warning(
@@ -22,19 +49,17 @@ static func create_entity_from_script(
 				+ " arguments - defaulting to PandoraEntity instead."
 			)
 		)
-		var entity = PandoraEntityScript.new()
-		entity.init_entity(id, name, icon_path, category_id)
-		return entity
-
-	var entity = clazz.new()
-	if not entity is PandoraEntity:
+		return PandoraEntityScript
+	var probe = clazz.new()
+	var ok: bool = probe is PandoraEntity
+	if probe is Node:
+		probe.free()
+	if not ok:
 		push_warning(
 			"Script '" + path + "' must extend PandoraEntity - defaulting to PandoraEntity instead."
 		)
-		entity = PandoraEntityScript.new()
-
-	entity.init_entity(id, name, icon_path, category_id)
-	return entity
+		return PandoraEntityScript
+	return clazz
 
 
 static func _get_entity_class(path: String) -> GDScript:
