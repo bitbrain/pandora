@@ -185,6 +185,49 @@ func test_entity_instance_data_type_lookup_color() -> void:
 	assert_that(instance.get_color("some-property")).is_equal(Color.RED)
 
 
+func test_reorder_properties() -> void:
+	var backend = create_object_backend()
+	var category = backend.create_category("category")
+	#var entity = backend.create_entity("entity", category)
+
+	var id = backend.create_property(category, "id", "string", "some_property")
+	var test = backend.create_property(category, "test", "string", "Test")
+
+	assert_that(id).is_not_null()
+	assert_that(test).is_not_null()
+	assert_int(len(category.get_entity_properties())).is_equal(2)
+	assert_that(category.get_entity_properties().get(0)).is_equal(id)
+	assert_that(category.get_entity_properties().get(1)).is_equal(test)
+	
+	backend.reorder_properties(id, 1)
+	
+	assert_that(category.get_entity_properties().get(0)).is_equal(test)
+	assert_that(category.get_entity_properties().get(1)).is_equal(id)
+
+
+func test_move_property() -> void:
+	var backend = create_object_backend()
+	var category = backend.create_category("category")
+
+	var id = backend.create_property(category, "id", "string", "some_property")
+	var test = backend.create_property(category, "test", "string", "Test")
+	var property = backend.create_property(category, "test2", "string", "Test2")
+	
+	assert_int(len(category.get_entity_properties())).is_equal(3)
+
+	# An entity cannot be moved referenced to itself
+	backend.move_property(id, id, PandoraEntityBackend.DropSection.BELOW)
+	assert_that(category.get_entity_properties().get(0)).is_equal(id)
+
+	backend.move_property(id, property, PandoraEntityBackend.DropSection.ABOVE)
+	assert_that(category.get_entity_properties().get(1)).is_equal(property)
+	assert_that(category.get_entity_properties().get(2)).is_equal(id)
+	
+	backend.move_property(id, test, PandoraEntityBackend.DropSection.ABOVE)
+	assert_that(category.get_entity_properties().get(0)).is_equal(id)
+	assert_that(category.get_entity_properties().get(1)).is_equal(test)
+
+
 func test_regenerate_all_ids() -> void:
 	var backend := create_object_backend()
 	var category := backend.create_category("Test A")
