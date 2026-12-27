@@ -1,21 +1,21 @@
-[gd_scene load_steps=3 format=3 uid="uid://bp0gaqyb10bns"]
+[gd_scene format=3 uid="uid://bp0gaqyb10bns"]
 
 [ext_resource type="Script" uid="uid://cc3lh861dwdq3" path="res://addons/pandora/ui/components/script_picker/script_picker.gd" id="1_7xx4n"]
 [ext_resource type="Texture2D" uid="uid://dimpswbv6s8t2" path="res://addons/pandora/icons/Folder.svg" id="2_gmucu"]
 
-[node name="ScriptPicker" type="HBoxContainer"]
+[node name="ScriptPicker" type="HBoxContainer" unique_id=774111290]
 size_flags_horizontal = 3
 script = ExtResource("1_7xx4n")
 
-[node name="LineEdit" type="LineEdit" parent="."]
+[node name="LineEdit" type="LineEdit" parent="." unique_id=1940521755]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Button" type="Button" parent="."]
+[node name="Button" type="Button" parent="." unique_id=692842040]
 layout_mode = 2
 icon = ExtResource("2_gmucu")
 
-[node name="FileDialog" type="FileDialog" parent="."]
+[node name="FileDialog" type="FileDialog" parent="." unique_id=2147061625]
 title = "Open a File"
 initial_position = 2
 size = Vector2i(400, 324)

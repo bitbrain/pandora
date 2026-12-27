@@ -8,10 +8,6 @@
 
 config_version=5
 
-[animation]
-
-compatibility/default_parent_skeleton_in_mesh_instance_3d=true
-
 [application]
 
 config/name="Pandora"
@@ -19,13 +15,13 @@ config/tags=PackedStringArray("addon", "godot4", "rpg", "data")
 run/main_scene="res://TestScene.tscn"
 config/use_custom_user_dir=true
 config/custom_user_dir_name="pandora"
-config/features=PackedStringArray("4.7", "Forward Plus")
+config/features=PackedStringArray("4.8", "Forward Plus")
 boot_splash/image="res://splash.png"
 config/icon="res://addons/pandora/icons/icon.png"
 
 [autoload]
 
-Pandora="*uid://bqv713p4thrli"
+Pandora="*res://addons/pandora/api.gd"
 
 [editor_plugins]
 

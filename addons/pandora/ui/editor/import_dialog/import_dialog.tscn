@@ -1,15 +1,15 @@
-[gd_scene load_steps=2 format=3 uid="uid://ceboo5esbe2ld"]
+[gd_scene format=3 uid="uid://ceboo5esbe2ld"]
 
 [ext_resource type="Script" uid="uid://4hj8geca1kqp" path="res://addons/pandora/ui/editor/import_dialog/import_dialog.gd" id="1_4evpu"]
 
-[node name="ImportDialog" type="Control"]
+[node name="ImportDialog" type="Control" unique_id=1003912145]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_4evpu")
 
-[node name="FileDialog" type="FileDialog" parent="."]
+[node name="FileDialog" type="FileDialog" parent="." unique_id=117353778]
 unique_name_in_owner = true
 title = "Open a File"
 initial_position = 1
@@ -20,7 +20,7 @@ file_mode = 0
 access = 2
 filters = PackedStringArray("*.pandora")
 
-[node name="NotificationDialog" type="AcceptDialog" parent="."]
+[node name="NotificationDialog" type="AcceptDialog" parent="." unique_id=1633952021]
 unique_name_in_owner = true
 title = "Import Finished!"
 initial_position = 1
@@ -28,7 +28,7 @@ size = Vector2i(274, 100)
 transient = false
 dialog_text = "0 records imported successfully!"
 
-[node name="ConfirmationDialog" type="ConfirmationDialog" parent="."]
+[node name="ConfirmationDialog" type="ConfirmationDialog" parent="." unique_id=2038823580]
 unique_name_in_owner = true
 title = "Confirm Import"
 initial_position = 1

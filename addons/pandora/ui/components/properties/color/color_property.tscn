@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://chj1ateikyk5"]
+[gd_scene format=3 uid="uid://chj1ateikyk5"]
 
 [ext_resource type="Script" uid="uid://cjpnsuvvhqlfc" path="res://addons/pandora/ui/components/properties/color/color_property.gd" id="1_tgtmt"]
 
-[node name="ColorProperty" type="MarginContainer"]
+[node name="ColorProperty" type="MarginContainer" unique_id=2058020480]
 offset_right = 8.0
 offset_bottom = 8.0
 size_flags_horizontal = 3
@@ -14,6 +14,6 @@ theme_override_constants/margin_bottom = 0
 script = ExtResource("1_tgtmt")
 type = "color"
 
-[node name="ColorPickerButton" type="ColorPickerButton" parent="."]
+[node name="ColorPickerButton" type="ColorPickerButton" parent="." unique_id=248253013]
 custom_minimum_size = Vector2(0, 55)
 layout_mode = 2

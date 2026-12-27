@@ -1,17 +1,17 @@
-[gd_scene load_steps=4 format=3 uid="uid://ctp7xnvi5ep0e"]
+[gd_scene format=3 uid="uid://ctp7xnvi5ep0e"]
 
 [ext_resource type="Script" uid="uid://d4efa7td5f0e0" path="res://addons/pandora/ui/editor/settings_dialog/settings_dialog.gd" id="1_4vos3"]
 [ext_resource type="Texture2D" uid="uid://dmh7pik8vjog8" path="res://addons/pandora/icons/pandora-icon.svg" id="2_4vos3"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4vos3"]
 
-[node name="SettingsDialog" type="Control"]
+[node name="SettingsDialog" type="Control" unique_id=1332919798]
 visible = false
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_4vos3")
 
-[node name="Window" type="Window" parent="."]
+[node name="Window" type="Window" parent="." unique_id=1581960900]
 disable_3d = true
 oversampling_override = 1.0
 title = "Extensions Settings"
@@ -22,7 +22,7 @@ wrap_controls = true
 content_scale_mode = 1
 content_scale_aspect = 4
 
-[node name="PanelContainer" type="PanelContainer" parent="Window"]
+[node name="PanelContainer" type="PanelContainer" parent="Window" unique_id=1470682974]
 self_modulate = Color(0, 0, 0, 1)
 anchors_preset = 15
 anchor_right = 1.0
@@ -31,18 +31,18 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_4vos3")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Window/PanelContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Window/PanelContainer" unique_id=265120345]
 layout_mode = 2
 
-[node name="ExtensionsContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer"]
+[node name="ExtensionsContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer" unique_id=1067489035]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="Window/PanelContainer/HBoxContainer/ExtensionsContainer"]
+[node name="Label" type="Label" parent="Window/PanelContainer/HBoxContainer/ExtensionsContainer" unique_id=854439796]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 0.69411767, 1)
 text = "Extensions list"
 
-[node name="ItemList" type="ItemList" parent="Window/PanelContainer/HBoxContainer/ExtensionsContainer"]
+[node name="ItemList" type="ItemList" parent="Window/PanelContainer/HBoxContainer/ExtensionsContainer" unique_id=488478818]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 size_flags_vertical = 3
@@ -50,16 +50,16 @@ item_count = 1
 item_0/text = "Default"
 item_0/icon = ExtResource("2_4vos3")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer" unique_id=789466004]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Label" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer" unique_id=1418564851]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.7882353, 0.3137255, 0.80784315, 1)
 text = "Pandora - Extensions Settings"
 
-[node name="MarginContainer" type="MarginContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer" unique_id=582153477]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_constants/margin_left = 5
@@ -67,14 +67,14 @@ theme_override_constants/margin_top = 5
 theme_override_constants/margin_right = 5
 theme_override_constants/margin_bottom = 5
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer" unique_id=2017173204]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=1282536889]
 layout_mode = 2
 text = "Here you can enable/disable any properties added by the extension or change their behaviours."
 
-[node name="NoProperties" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+[node name="NoProperties" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=1069872066]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
@@ -84,7 +84,7 @@ text = "This extensions doesn't add custom properties to Pandora."
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="SelectExtension" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+[node name="SelectExtension" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=553495574]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
@@ -94,24 +94,24 @@ text = "Select an extension to check its configuration"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ExtConfigurationContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+[node name="ExtConfigurationContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=780339166]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Label" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer"]
+[node name="Label" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer" unique_id=1707888162]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.6039216, 0.44313726, 0.4117647, 1)
 text = "All Properties"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer" unique_id=2127398336]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Properties" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer"]
+[node name="Properties" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer" unique_id=540088473]
 layout_mode = 2
 
-[node name="PropertyItemList" type="ItemList" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/Properties"]
+[node name="PropertyItemList" type="ItemList" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/Properties" unique_id=968064943]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
@@ -120,62 +120,62 @@ theme_override_colors/font_selected_color = Color(0.64705884, 0.25490198, 0.6627
 item_count = 1
 item_0/text = "TestProperty"
 
-[node name="Button" type="Button" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/Properties"]
+[node name="Button" type="Button" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/Properties" unique_id=293360314]
 layout_mode = 2
 text = "New Property"
 
-[node name="ScrollContainer" type="ScrollContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer"]
+[node name="ScrollContainer" type="ScrollContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer" unique_id=1848752019]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="PropertyContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer"]
+[node name="PropertyContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer" unique_id=983725277]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="PropertyDescription" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer"]
+[node name="PropertyDescription" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer" unique_id=511502565]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Defines the main attributes of an entity (mob, player, NPC, etc.)."
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer" unique_id=2035675178]
 layout_mode = 2
 
-[node name="EnableButton" type="CheckButton" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/HBoxContainer"]
+[node name="EnableButton" type="CheckButton" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/HBoxContainer" unique_id=966691991]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0
 text = "Enable property"
 
-[node name="ShowPropertyOnTop" type="CheckButton" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/HBoxContainer"]
+[node name="ShowPropertyOnTop" type="CheckButton" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/HBoxContainer" unique_id=1786705835]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0
 disabled = true
 text = "Show property on top (inside Property bar)"
 
-[node name="CustomizationContainer" type="FoldableContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer"]
+[node name="CustomizationContainer" type="FoldableContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer" unique_id=1072585267]
 unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0.47058824)
 layout_mode = 2
 title = "Customize Property"
 
-[node name="PropertyShowcase" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer"]
+[node name="PropertyShowcase" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer" unique_id=817700345]
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer/PropertyShowcase"]
+[node name="MarginContainer" type="MarginContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer/PropertyShowcase" unique_id=1173544607]
 layout_mode = 2
 theme_override_constants/margin_left = 10
 theme_override_constants/margin_top = 0
 theme_override_constants/margin_right = 10
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer/PropertyShowcase/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer/PropertyShowcase/MarginContainer" unique_id=515677386]
 layout_mode = 2
 
-[node name="PanelContainer" type="PanelContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer/PropertyShowcase/MarginContainer/VBoxContainer"]
+[node name="PanelContainer" type="PanelContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer/PropertyShowcase/MarginContainer/VBoxContainer" unique_id=1946146000]
 layout_mode = 2
 
-[node name="PropertySceneContainer" type="MarginContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer/PropertyShowcase/MarginContainer/VBoxContainer/PanelContainer"]
+[node name="PropertySceneContainer" type="MarginContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer/PropertyShowcase/MarginContainer/VBoxContainer/PanelContainer" unique_id=208126394]
 unique_name_in_owner = true
 layout_mode = 2
 mouse_filter = 0
@@ -187,89 +187,89 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="MarginContainer" type="MarginContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer/PropertyShowcase/MarginContainer/VBoxContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer/PropertyShowcase/MarginContainer/VBoxContainer" unique_id=1688324635]
 layout_mode = 2
 theme_override_constants/margin_left = 5
 theme_override_constants/margin_top = 5
 theme_override_constants/margin_right = 5
 theme_override_constants/margin_bottom = 5
 
-[node name="FieldsSettings" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer/PropertyShowcase/MarginContainer/VBoxContainer/MarginContainer"]
+[node name="FieldsSettings" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/CustomizationContainer/PropertyShowcase/MarginContainer/VBoxContainer/MarginContainer" unique_id=1636809572]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="DependenciesContainer" type="FoldableContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer"]
+[node name="DependenciesContainer" type="FoldableContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer" unique_id=1489653210]
 unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0.47058824)
 layout_mode = 2
 title = "Dependencies"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer" unique_id=715708390]
 layout_mode = 2
 
-[node name="PropertiesDependencies" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer"]
+[node name="PropertiesDependencies" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer" unique_id=1400399462]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="HSeparator" type="HSeparator" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/PropertiesDependencies"]
+[node name="HSeparator" type="HSeparator" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/PropertiesDependencies" unique_id=1508004340]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/PropertiesDependencies"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/PropertiesDependencies" unique_id=756297610]
 layout_mode = 2
 
-[node name="Dependecies" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/PropertiesDependencies/HBoxContainer"]
+[node name="Dependecies" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/PropertiesDependencies/HBoxContainer" unique_id=80158338]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(1, 0.23921569, 0.2509804, 1)
 text = "Dependencies (Properties)"
 
-[node name="Button" type="Button" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/PropertiesDependencies/HBoxContainer"]
+[node name="Button" type="Button" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/PropertiesDependencies/HBoxContainer" unique_id=1215327052]
 layout_mode = 2
 text = "Add dependency"
 
-[node name="GridContainer" type="GridContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/PropertiesDependencies"]
+[node name="GridContainer" type="GridContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/PropertiesDependencies" unique_id=1612194671]
 layout_mode = 2
 theme_override_constants/h_separation = 30
 columns = 5
 
-[node name="EntitiesDependencies" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer"]
+[node name="EntitiesDependencies" type="VBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer" unique_id=21273092]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 
-[node name="HSeparator" type="HSeparator" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies"]
+[node name="HSeparator" type="HSeparator" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies" unique_id=113849845]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies" unique_id=1443860258]
 layout_mode = 2
 
-[node name="Dependecies" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies/HBoxContainer"]
+[node name="Dependecies" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies/HBoxContainer" unique_id=408378189]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(1, 0.23921569, 0.2509804, 1)
 text = "Dependencies (Entities/Models)"
 
-[node name="Button" type="Button" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies/HBoxContainer"]
+[node name="Button" type="Button" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies/HBoxContainer" unique_id=2020338699]
 layout_mode = 2
 text = "Add dependency"
 
-[node name="GridContainer" type="GridContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies"]
+[node name="GridContainer" type="GridContainer" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies" unique_id=664072397]
 layout_mode = 2
 theme_override_constants/h_separation = 30
 columns = 5
 
-[node name="Label" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies/GridContainer"]
+[node name="Label" type="Label" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies/GridContainer" unique_id=1750258946]
 layout_mode = 2
 text = "ItemEntity"
 
-[node name="BottomSpace" type="HSeparator" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies"]
+[node name="BottomSpace" type="HSeparator" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer/DependenciesContainer/VBoxContainer/EntitiesDependencies" unique_id=1860449651]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="Button" type="Button" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer"]
+[node name="Button" type="Button" parent="Window/PanelContainer/HBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/ExtConfigurationContainer/HBoxContainer/ScrollContainer/PropertyContainer" unique_id=813892985]
 custom_minimum_size = Vector2(160, 0)
 layout_mode = 2
 size_flags_horizontal = 8
@@ -277,87 +277,87 @@ size_flags_vertical = 10
 theme_override_colors/font_color = Color(0.8745098, 0.24313726, 0, 1)
 text = "Delete Property"
 
-[node name="CreationDialog" type="ConfirmationDialog" parent="Window"]
+[node name="CreationDialog" type="ConfirmationDialog" parent="Window" unique_id=1566485892]
 oversampling_override = 1.0
 title = "New Property"
 initial_position = 2
 size = Vector2i(500, 246)
 ok_button_text = "Create"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Window/CreationDialog"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Window/CreationDialog" unique_id=1312543152]
 offset_left = 8.0
 offset_top = 8.0
 offset_right = 492.0
 offset_bottom = 197.0
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Window/CreationDialog/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Window/CreationDialog/VBoxContainer" unique_id=258841257]
 layout_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Window/CreationDialog/VBoxContainer/HBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Window/CreationDialog/VBoxContainer/HBoxContainer" unique_id=65119193]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Label" type="Label" parent="Window/CreationDialog/VBoxContainer/HBoxContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="Window/CreationDialog/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=551565578]
 layout_mode = 2
 text = "Property Name"
 
-[node name="LineEdit" type="LineEdit" parent="Window/CreationDialog/VBoxContainer/HBoxContainer/VBoxContainer"]
+[node name="LineEdit" type="LineEdit" parent="Window/CreationDialog/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=920344730]
 layout_mode = 2
 placeholder_text = "TestProperty"
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="Window/CreationDialog/VBoxContainer/HBoxContainer"]
+[node name="VBoxContainer2" type="VBoxContainer" parent="Window/CreationDialog/VBoxContainer/HBoxContainer" unique_id=1974966112]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Label2" type="Label" parent="Window/CreationDialog/VBoxContainer/HBoxContainer/VBoxContainer2"]
+[node name="Label2" type="Label" parent="Window/CreationDialog/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=977050132]
 layout_mode = 2
 text = "Type"
 
-[node name="LineEdit2" type="LineEdit" parent="Window/CreationDialog/VBoxContainer/HBoxContainer/VBoxContainer2"]
+[node name="LineEdit2" type="LineEdit" parent="Window/CreationDialog/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=1522719626]
 layout_mode = 2
 placeholder_text = "test_property"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Window/CreationDialog/VBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Window/CreationDialog/VBoxContainer" unique_id=193126594]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="Window/CreationDialog/VBoxContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="Window/CreationDialog/VBoxContainer/VBoxContainer" unique_id=1353957114]
 layout_mode = 2
 text = "Description"
 
-[node name="TextEdit" type="TextEdit" parent="Window/CreationDialog/VBoxContainer/VBoxContainer"]
+[node name="TextEdit" type="TextEdit" parent="Window/CreationDialog/VBoxContainer/VBoxContainer" unique_id=1156385183]
 custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 placeholder_text = "Write here a description of your property"
 
-[node name="DependencyDialog" type="ConfirmationDialog" parent="Window"]
+[node name="DependencyDialog" type="ConfirmationDialog" parent="Window" unique_id=380014074]
 oversampling_override = 1.0
 title = "Add new dependency"
 initial_position = 2
 size = Vector2i(300, 166)
 ok_button_text = "Add"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Window/DependencyDialog"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Window/DependencyDialog" unique_id=1463426408]
 offset_left = 8.0
 offset_top = 8.0
 offset_right = 292.0
 offset_bottom = 117.0
 
-[node name="Label" type="Label" parent="Window/DependencyDialog/VBoxContainer"]
+[node name="Label" type="Label" parent="Window/DependencyDialog/VBoxContainer" unique_id=1201362971]
 layout_mode = 2
 text = "Select a property"
 
-[node name="OptionButton" type="OptionButton" parent="Window/DependencyDialog/VBoxContainer"]
+[node name="OptionButton" type="OptionButton" parent="Window/DependencyDialog/VBoxContainer" unique_id=1552819200]
 layout_mode = 2
 
-[node name="Label2" type="Label" parent="Window/DependencyDialog/VBoxContainer"]
+[node name="Label2" type="Label" parent="Window/DependencyDialog/VBoxContainer" unique_id=774802521]
 layout_mode = 2
 text = "Type of dependency"
 
-[node name="LineEdit" type="LineEdit" parent="Window/DependencyDialog/VBoxContainer"]
+[node name="LineEdit" type="LineEdit" parent="Window/DependencyDialog/VBoxContainer" unique_id=1893131491]
 layout_mode = 2
 editable = false
 
-[node name="EnableDialog" type="ConfirmationDialog" parent="Window"]
+[node name="EnableDialog" type="ConfirmationDialog" parent="Window" unique_id=1150732339]
 oversampling_override = 1.0
 title = "Warning"
 initial_position = 2
@@ -366,7 +366,7 @@ ok_button_text = "Enable"
 dialog_text = "The selected property is disabled.
 Do you want to enable it?"
 
-[node name="DependencyCheckAlert" type="AcceptDialog" parent="Window"]
+[node name="DependencyCheckAlert" type="AcceptDialog" parent="Window" unique_id=1057885261]
 oversampling_override = 1.0
 title = "Warning!"
 initial_position = 2

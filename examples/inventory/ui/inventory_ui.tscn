@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://2meu4gdjnodt"]
+[gd_scene format=3 uid="uid://2meu4gdjnodt"]
 
 [ext_resource type="Script" uid="uid://dvuu6ouefb452" path="res://examples/inventory/ui/inventory_ui.gd" id="1_0oe7e"]
 [ext_resource type="Texture2D" uid="uid://cb6str3hxrsdi" path="res://addons/pandora/icons/KeyValue.svg" id="2_hk48w"]
@@ -8,7 +8,7 @@
 script = ExtResource("2_u024b")
 _id = "49"
 
-[node name="InventoryUI" type="GridContainer"]
+[node name="InventoryUI" type="GridContainer" unique_id=382196351]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -20,38 +20,38 @@ columns = 3
 script = ExtResource("1_0oe7e")
 category = SubResource("Resource_aygen")
 
-[node name="Slot1" type="TextureRect" parent="."]
+[node name="Slot1" type="TextureRect" parent="." unique_id=154520914]
 layout_mode = 2
 texture = ExtResource("2_hk48w")
 
-[node name="Slot2" type="TextureRect" parent="."]
+[node name="Slot2" type="TextureRect" parent="." unique_id=1787188387]
 layout_mode = 2
 texture = ExtResource("2_hk48w")
 
-[node name="Slot3" type="TextureRect" parent="."]
+[node name="Slot3" type="TextureRect" parent="." unique_id=1352760843]
 layout_mode = 2
 texture = ExtResource("2_hk48w")
 
-[node name="Slot4" type="TextureRect" parent="."]
+[node name="Slot4" type="TextureRect" parent="." unique_id=824342836]
 layout_mode = 2
 texture = ExtResource("2_hk48w")
 
-[node name="Slot5" type="TextureRect" parent="."]
+[node name="Slot5" type="TextureRect" parent="." unique_id=3185194]
 layout_mode = 2
 texture = ExtResource("2_hk48w")
 
-[node name="Slot6" type="TextureRect" parent="."]
+[node name="Slot6" type="TextureRect" parent="." unique_id=1708830412]
 layout_mode = 2
 texture = ExtResource("2_hk48w")
 
-[node name="Slot7" type="TextureRect" parent="."]
+[node name="Slot7" type="TextureRect" parent="." unique_id=148052109]
 layout_mode = 2
 texture = ExtResource("2_hk48w")
 
-[node name="Slot8" type="TextureRect" parent="."]
+[node name="Slot8" type="TextureRect" parent="." unique_id=1507406614]
 layout_mode = 2
 texture = ExtResource("2_hk48w")
 
-[node name="Slot9" type="TextureRect" parent="."]
+[node name="Slot9" type="TextureRect" parent="." unique_id=722431425]
 layout_mode = 2
 texture = ExtResource("2_hk48w")

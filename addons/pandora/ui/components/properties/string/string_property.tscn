@@ -1,12 +1,12 @@
-[gd_scene load_steps=2 format=3 uid="uid://d02rt6sxqqha6"]
+[gd_scene format=3 uid="uid://d02rt6sxqqha6"]
 
 [ext_resource type="Script" uid="uid://by1xtep440y1d" path="res://addons/pandora/ui/components/properties/string/string_property.gd" id="1_d17kv"]
 
-[node name="StringProperty" type="MarginContainer"]
+[node name="StringProperty" type="MarginContainer" unique_id=34386395]
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("1_d17kv")
 type = "string"
 
-[node name="LineEdit" type="LineEdit" parent="."]
+[node name="LineEdit" type="LineEdit" parent="." unique_id=302406315]
 layout_mode = 2

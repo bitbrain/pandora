@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://c3j2xs0rnqdst"]
+[gd_scene format=3 uid="uid://c3j2xs0rnqdst"]
 
 [ext_resource type="Script" uid="uid://bhwuibto5k3jv" path="res://mock/mock_scene.gd" id="1_m4lrk"]
 [ext_resource type="Script" uid="uid://dp0reebqd8ox4" path="res://mock/custom_mock_entity.gd" id="2_mijc7"]
@@ -12,7 +12,7 @@ _id = "55"
 script = ExtResource("3_dox3s")
 _id = "3"
 
-[node name="MockScene" type="Node2D"]
+[node name="MockScene" type="Node2D" unique_id=499175468]
 script = ExtResource("1_m4lrk")
 entity = SubResource("Resource_qaqi5")
 category = SubResource("Resource_dgwox")

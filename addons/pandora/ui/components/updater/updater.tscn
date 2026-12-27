@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://dtwiql0cpn5hu"]
+[gd_scene format=3 uid="uid://dtwiql0cpn5hu"]
 
 [ext_resource type="Script" uid="uid://df16diqheefu8" path="res://addons/pandora/ui/components/updater/updater.gd" id="1_e18b4"]
 [ext_resource type="Texture2D" uid="uid://crgjwaubao8pj" path="res://addons/pandora/icons/icon.png" id="1_jpf8m"]
 
-[node name="UpdaterControl" type="Control"]
+[node name="UpdaterControl" type="Control" unique_id=1705712208]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -16,9 +16,9 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_e18b4")
 
-[node name="HTTPRequest" type="HTTPRequest" parent="."]
+[node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=274010202]
 
-[node name="VBoxContainer" type="VBoxContainer" parent="."]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=392251609]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -27,11 +27,11 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 8
 
-[node name="ReleaseNotesText" type="Label" parent="VBoxContainer"]
+[node name="ReleaseNotesText" type="Label" parent="VBoxContainer" unique_id=1803415803]
 layout_mode = 2
 text = "Release Notes"
 
-[node name="ReleaseText" type="TextEdit" parent="VBoxContainer"]
+[node name="ReleaseText" type="TextEdit" parent="VBoxContainer" unique_id=309352546]
 custom_minimum_size = Vector2(256, 256)
 layout_mode = 2
 editable = false
@@ -39,10 +39,10 @@ context_menu_enabled = false
 shortcut_keys_enabled = false
 deselect_on_focus_loss_enabled = false
 drag_and_drop_selection_enabled = false
-virtual_keyboard_enabled = false
 middle_mouse_paste_enabled = false
+virtual_keyboard_enabled = false
 
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer" unique_id=1154264107]
 visible = false
 custom_minimum_size = Vector2(128, 128)
 layout_mode = 2
@@ -50,22 +50,22 @@ texture = ExtResource("1_jpf8m")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="VersionText" type="Label" parent="VBoxContainer"]
+[node name="VersionText" type="Label" parent="VBoxContainer" unique_id=789465493]
 layout_mode = 2
 text = "Latest version: vx.y.-alphaZ"
 horizontal_alignment = 1
 
-[node name="CenterContainer" type="CenterContainer" parent="VBoxContainer"]
+[node name="CenterContainer" type="CenterContainer" parent="VBoxContainer" unique_id=729791263]
 layout_mode = 2
 
-[node name="DownloadButton" type="Button" parent="VBoxContainer/CenterContainer"]
+[node name="DownloadButton" type="Button" parent="VBoxContainer/CenterContainer" unique_id=2065671221]
 layout_mode = 2
 text = "Download and install"
 
-[node name="CenterContainer2" type="CenterContainer" parent="VBoxContainer"]
+[node name="CenterContainer2" type="CenterContainer" parent="VBoxContainer" unique_id=633877236]
 layout_mode = 2
 
-[node name="LinkButton" type="LinkButton" parent="VBoxContainer/CenterContainer2"]
+[node name="LinkButton" type="LinkButton" parent="VBoxContainer/CenterContainer2" unique_id=1631862979]
 layout_mode = 2
 text = "Release Notes"
 

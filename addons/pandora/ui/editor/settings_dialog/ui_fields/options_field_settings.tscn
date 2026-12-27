@@ -1,28 +1,28 @@
-[gd_scene load_steps=4 format=3 uid="uid://7c8j3yx3hnr4"]
+[gd_scene format=3 uid="uid://7c8j3yx3hnr4"]
 
 [ext_resource type="Texture2D" uid="uid://b0mt8ysdc5m4a" path="res://addons/pandora/icons/Edit.svg" id="1_atebi"]
 [ext_resource type="Script" uid="uid://qx222rida1tm" path="res://addons/pandora/ui/editor/settings_dialog/ui_fields/options_field_settings.gd" id="1_ceb5e"]
 [ext_resource type="Script" uid="uid://1higomb3gr2t" path="res://addons/pandora/ui/editor/settings_dialog/ui_fields/options_window.gd" id="3_xc8d3"]
 
-[node name="OptionsFieldSettings" type="VBoxContainer"]
+[node name="OptionsFieldSettings" type="VBoxContainer" unique_id=2096301910]
 script = ExtResource("1_ceb5e")
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1537756710]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.59607846, 0.43529412, 0.40392157, 1)
 text = "Options Settings"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="."]
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1148885698]
 layout_mode = 2
 
-[node name="CheckButton" type="CheckButton" parent="HBoxContainer"]
+[node name="CheckButton" type="CheckButton" parent="HBoxContainer" unique_id=344827120]
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 8
 button_pressed = true
 text = "Enable field"
 
-[node name="LineEdit" type="LineEdit" parent="HBoxContainer"]
+[node name="LineEdit" type="LineEdit" parent="HBoxContainer" unique_id=654515680]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "0 Options"
@@ -30,16 +30,16 @@ alignment = 1
 editable = false
 expand_to_text_length = true
 context_menu_enabled = false
-virtual_keyboard_enabled = false
 shortcut_keys_enabled = false
 selecting_enabled = false
 flat = true
+virtual_keyboard_enabled = false
 
-[node name="Button" type="Button" parent="HBoxContainer"]
+[node name="Button" type="Button" parent="HBoxContainer" unique_id=780908913]
 layout_mode = 2
 icon = ExtResource("1_atebi")
 
-[node name="OptionsWindow" type="Window" parent="."]
+[node name="OptionsWindow" type="Window" parent="." unique_id=1535771808]
 disable_3d = true
 oversampling_override = 1.0
 title = "Options Manager"
@@ -51,7 +51,7 @@ content_scale_mode = 1
 content_scale_aspect = 4
 script = ExtResource("3_xc8d3")
 
-[node name="Panel" type="Panel" parent="OptionsWindow"]
+[node name="Panel" type="Panel" parent="OptionsWindow" unique_id=1829936084]
 self_modulate = Color(0, 0, 0, 1)
 anchors_preset = 15
 anchor_right = 1.0
@@ -59,7 +59,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="OptionsWindow/Panel"]
+[node name="MarginContainer" type="MarginContainer" parent="OptionsWindow/Panel" unique_id=286550118]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -71,41 +71,41 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="MainContainer" type="VBoxContainer" parent="OptionsWindow/Panel/MarginContainer"]
+[node name="MainContainer" type="VBoxContainer" parent="OptionsWindow/Panel/MarginContainer" unique_id=1577131281]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="ScrollContainer" type="ScrollContainer" parent="OptionsWindow/Panel/MarginContainer/MainContainer"]
+[node name="ScrollContainer" type="ScrollContainer" parent="OptionsWindow/Panel/MarginContainer/MainContainer" unique_id=707840957]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="OptionsWindow/Panel/MarginContainer/MainContainer/ScrollContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="OptionsWindow/Panel/MarginContainer/MainContainer/ScrollContainer" unique_id=1427208112]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="MarginContainer" type="MarginContainer" parent="OptionsWindow/Panel/MarginContainer/MainContainer/ScrollContainer/VBoxContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="OptionsWindow/Panel/MarginContainer/MainContainer/ScrollContainer/VBoxContainer" unique_id=289522381]
 layout_mode = 2
 size_flags_horizontal = 8
 theme_override_constants/margin_bottom = 10
 
-[node name="NewItemButton" type="Button" parent="OptionsWindow/Panel/MarginContainer/MainContainer/ScrollContainer/VBoxContainer/MarginContainer"]
+[node name="NewItemButton" type="Button" parent="OptionsWindow/Panel/MarginContainer/MainContainer/ScrollContainer/VBoxContainer/MarginContainer" unique_id=1246727375]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Add New Item +"
 
-[node name="ArrayItems" type="VBoxContainer" parent="OptionsWindow/Panel/MarginContainer/MainContainer/ScrollContainer/VBoxContainer"]
+[node name="ArrayItems" type="VBoxContainer" parent="OptionsWindow/Panel/MarginContainer/MainContainer/ScrollContainer/VBoxContainer" unique_id=1126156435]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="CenterContainer" type="CenterContainer" parent="OptionsWindow/Panel/MarginContainer/MainContainer"]
+[node name="CenterContainer" type="CenterContainer" parent="OptionsWindow/Panel/MarginContainer/MainContainer" unique_id=1309378398]
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="OptionsWindow/Panel/MarginContainer/MainContainer/CenterContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="OptionsWindow/Panel/MarginContainer/MainContainer/CenterContainer" unique_id=738487619]
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="CloseButton" type="Button" parent="OptionsWindow/Panel/MarginContainer/MainContainer/CenterContainer/HBoxContainer"]
+[node name="CloseButton" type="Button" parent="OptionsWindow/Panel/MarginContainer/MainContainer/CenterContainer/HBoxContainer" unique_id=480238881]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Close"

@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://ctmsh7eg6wypu"]
+[gd_scene format=3 uid="uid://ctmsh7eg6wypu"]
 
 [ext_resource type="Script" uid="uid://nrk4g58k31is" path="res://addons/pandora/ui/components/entity_tree/entity_tree.gd" id="1_0uafu"]
 [ext_resource type="PackedScene" uid="uid://piqbfrsn5bi1" path="res://addons/pandora/ui/components/loading_spinner/LoadingSpinner.tscn" id="2_dokdi"]
 
-[node name="EntityTree" type="Tree"]
+[node name="EntityTree" type="Tree" unique_id=165061082]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -14,10 +14,10 @@ mouse_filter = 1
 hide_root = true
 script = ExtResource("1_0uafu")
 
-[node name="LoadingSpinner" parent="." instance=ExtResource("2_dokdi")]
+[node name="LoadingSpinner" parent="." unique_id=1132609714 instance=ExtResource("2_dokdi")]
 layout_mode = 1
 
-[node name="ConfirmationDialog" type="ConfirmationDialog" parent="."]
+[node name="ConfirmationDialog" type="ConfirmationDialog" parent="." unique_id=219331785]
 initial_position = 2
 size = Vector2i(303, 80)
 dialog_text = "Are you sure you want to delete '%s'?"
