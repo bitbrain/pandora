@@ -1,5 +1,7 @@
 class_name PandoraReference extends RefCounted
 
+const ScriptUtil = preload("res://addons/pandora/util/script_util.gd")
+
 enum Type { ENTITY, CATEGORY }
 
 var _entity_id: String
@@ -13,9 +15,9 @@ func _init(entity_id: String, type: Type) -> void:
 
 func get_entity() -> PandoraEntity:
 	if _type == Type.ENTITY:
-		return Pandora.get_entity(_entity_id)
+		return ScriptUtil.get_api().get_entity(_entity_id)
 	else:
-		return Pandora.get_category(_entity_id)
+		return ScriptUtil.get_api().get_category(_entity_id)
 
 
 func load_data(data: Dictionary) -> void:

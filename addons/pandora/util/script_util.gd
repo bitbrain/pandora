@@ -3,6 +3,11 @@ extends Node
 const PandoraEntityScript = preload("res://addons/pandora/model/entity.gd")
 
 
+static func get_api() -> Node:
+	var tree := Engine.get_main_loop() as SceneTree
+	return tree.root.get_node("Pandora")
+
+
 static func create_entity_from_script(
 	path: String, id: String, name: String, icon_path: String, category_id: String
 ):
