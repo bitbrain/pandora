@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://brp6oodbm37gk"]
+[gd_scene format=3 uid="uid://brp6oodbm37gk"]
 
 [ext_resource type="Script" uid="uid://yfs0hurvmhd1" path="res://addons/pandora/ui/components/properties/bool/bool_property.gd" id="1_aee5b"]
 
-[node name="BoolProperty" type="MarginContainer"]
+[node name="BoolProperty" type="MarginContainer" unique_id=601567393]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -13,5 +13,5 @@ size_flags_vertical = 3
 script = ExtResource("1_aee5b")
 type = "bool"
 
-[node name="CheckButton" type="CheckButton" parent="."]
+[node name="CheckButton" type="CheckButton" parent="." unique_id=636435633]
 layout_mode = 2

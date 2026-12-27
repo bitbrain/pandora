@@ -1,5 +1,7 @@
 class_name PandoraPropertyInstance extends Resource
 
+const ScriptUtil = preload("res://addons/pandora/util/script_util.gd")
+
 var _property_id: String
 var _value: Variant
 # not persisted -> set at runtime
@@ -37,7 +39,7 @@ func set_property_value(value: Variant) -> void:
 
 func load_data(data: Dictionary) -> void:
 	_property_id = data["_property_id"]
-	_property = Pandora.get_property(_property_id) as PandoraProperty
+	_property = ScriptUtil.get_api().get_property(_property_id) as PandoraProperty
 	var type = _property.get_property_type() as PandoraPropertyType
 	_value = type.parse_value(data["_value"])
 

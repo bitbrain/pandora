@@ -254,7 +254,7 @@ func deserialize(data: Dictionary) -> PandoraEntity:
 			"Unable to deserialize data! Not an instance! Call PandoraEntity.instantiate() to create instances."
 		)
 		return
-	var entity = Pandora.get_entity(data["_id"])
+	var entity = get_entity(data["_id"])
 	if not entity:
 		return
 	var instance = ScriptUtil.create_entity_from_script(entity.get_script_path(), "", "", "", "")

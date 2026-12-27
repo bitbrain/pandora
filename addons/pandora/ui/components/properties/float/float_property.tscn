@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://75nkqyavb3aj"]
+[gd_scene format=3 uid="uid://75nkqyavb3aj"]
 
 [ext_resource type="Script" uid="uid://cmyen1e0ae0xx" path="res://addons/pandora/ui/components/properties/float/float_property.gd" id="1_1npi1"]
 
-[node name="FloatProperty" type="MarginContainer"]
+[node name="FloatProperty" type="MarginContainer" unique_id=796380300]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -13,10 +13,10 @@ size_flags_vertical = 3
 script = ExtResource("1_1npi1")
 type = "float"
 
-[node name="SpinBox" type="SpinBox" parent="."]
+[node name="SpinBox" type="SpinBox" parent="." unique_id=581649051]
 layout_mode = 2
-min_value = -1e+08
-max_value = 1e+08
+min_value = -100000000.0
+max_value = 100000000.0
 step = 0.01
 custom_arrow_step = 0.01
 select_all_on_focus = true

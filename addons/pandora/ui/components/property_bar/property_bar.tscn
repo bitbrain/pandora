@@ -1,4 +1,4 @@
-[gd_scene load_steps=27 format=3 uid="uid://8namx0kxhw0"]
+[gd_scene format=3 uid="uid://8namx0kxhw0"]
 
 [ext_resource type="Script" uid="uid://bxesr1w5ukygv" path="res://addons/pandora/ui/components/property_bar/property_bar.gd" id="1_0r2cp"]
 [ext_resource type="Texture2D" uid="uid://do5tkodyvid10" path="res://addons/pandora/icons/String.svg" id="1_4esni"]
@@ -27,13 +27,13 @@
 [ext_resource type="PackedScene" uid="uid://cckh8r5sngw1m" path="res://addons/pandora/ui/components/properties/vector/vector3/vector3_property.tscn" id="18_oxp4m"]
 [ext_resource type="PackedScene" uid="uid://ckdfcxfes51ia" path="res://addons/pandora/ui/components/properties/array/array_property.tscn" id="18_sjnhs"]
 
-[node name="PropertyBar" type="HBoxContainer"]
+[node name="PropertyBar" type="HBoxContainer" unique_id=20812428]
 offset_right = 35.0
 offset_bottom = 33.0
 theme_override_constants/separation = 10
 script = ExtResource("1_0r2cp")
 
-[node name="AddTextPropertyButton" type="Button" parent="."]
+[node name="AddTextPropertyButton" type="Button" parent="." unique_id=581254906]
 layout_mode = 2
 size_flags_horizontal = 0
 tooltip_text = "String property"
@@ -41,7 +41,7 @@ icon = ExtResource("1_4esni")
 script = ExtResource("3_kwfh5")
 scene = ExtResource("4_noo0c")
 
-[node name="AddIntegerPropertyButton" type="Button" parent="."]
+[node name="AddIntegerPropertyButton" type="Button" parent="." unique_id=1782282198]
 layout_mode = 2
 size_flags_horizontal = 0
 tooltip_text = "Integer property"
@@ -49,7 +49,7 @@ icon = ExtResource("2_vpyx8")
 script = ExtResource("3_kwfh5")
 scene = ExtResource("6_bgkni")
 
-[node name="AddFloatPropertyButton" type="Button" parent="."]
+[node name="AddFloatPropertyButton" type="Button" parent="." unique_id=14454692]
 layout_mode = 2
 size_flags_horizontal = 0
 tooltip_text = "Float property"
@@ -57,7 +57,7 @@ icon = ExtResource("3_d0hjc")
 script = ExtResource("3_kwfh5")
 scene = ExtResource("8_7fghm")
 
-[node name="AddBoolPropertyButton" type="Button" parent="."]
+[node name="AddBoolPropertyButton" type="Button" parent="." unique_id=55609442]
 layout_mode = 2
 size_flags_horizontal = 0
 tooltip_text = "Bool property"
@@ -65,35 +65,35 @@ icon = ExtResource("4_wkogm")
 script = ExtResource("3_kwfh5")
 scene = ExtResource("10_jsvgc")
 
-[node name="AddVector2iPropertyButton" type="Button" parent="."]
+[node name="AddVector2iPropertyButton" type="Button" parent="." unique_id=1281485775]
 layout_mode = 2
 tooltip_text = "Vector2i property"
 icon = ExtResource("11_2g827")
 script = ExtResource("3_kwfh5")
 scene = ExtResource("11_wu1l4")
 
-[node name="AddVector2PropertyButton" type="Button" parent="."]
+[node name="AddVector2PropertyButton" type="Button" parent="." unique_id=447385399]
 layout_mode = 2
 tooltip_text = "Vector2 property"
 icon = ExtResource("13_c5fps")
 script = ExtResource("3_kwfh5")
 scene = ExtResource("14_oowe1")
 
-[node name="AddVector3iPropertyButton" type="Button" parent="."]
+[node name="AddVector3iPropertyButton" type="Button" parent="." unique_id=1808932883]
 layout_mode = 2
 tooltip_text = "Vector3i property"
 icon = ExtResource("13_26qay")
 script = ExtResource("3_kwfh5")
 scene = ExtResource("12_6vngj")
 
-[node name="AddVector3PropertyButton" type="Button" parent="."]
+[node name="AddVector3PropertyButton" type="Button" parent="." unique_id=2049636764]
 layout_mode = 2
 tooltip_text = "Vector3 property"
 icon = ExtResource("17_bx0em")
 script = ExtResource("3_kwfh5")
 scene = ExtResource("18_oxp4m")
 
-[node name="AddColorPropertyButton" type="Button" parent="."]
+[node name="AddColorPropertyButton" type="Button" parent="." unique_id=1352403601]
 layout_mode = 2
 size_flags_horizontal = 0
 tooltip_text = "Color property"
@@ -101,7 +101,7 @@ icon = ExtResource("5_m2x7s")
 script = ExtResource("3_kwfh5")
 scene = ExtResource("12_xjj7h")
 
-[node name="AddReferencePropertyButton" type="Button" parent="."]
+[node name="AddReferencePropertyButton" type="Button" parent="." unique_id=96643458]
 layout_mode = 2
 size_flags_horizontal = 0
 tooltip_text = "Reference property"
@@ -109,14 +109,14 @@ icon = ExtResource("13_y2aqa")
 script = ExtResource("3_kwfh5")
 scene = ExtResource("13_suig5")
 
-[node name="AddResourcePropertyButton" type="Button" parent="."]
+[node name="AddResourcePropertyButton" type="Button" parent="." unique_id=187385992]
 layout_mode = 2
 tooltip_text = "Resource property"
 icon = ExtResource("15_dus4l")
 script = ExtResource("3_kwfh5")
 scene = ExtResource("16_qe711")
 
-[node name="AddArrayPropertyButton" type="Button" parent="."]
+[node name="AddArrayPropertyButton" type="Button" parent="." unique_id=1489794031]
 layout_mode = 2
 tooltip_text = "Array property"
 icon = ExtResource("17_ebxvo")

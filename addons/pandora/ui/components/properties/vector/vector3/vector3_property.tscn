@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://cckh8r5sngw1m"]
+[gd_scene format=3 uid="uid://cckh8r5sngw1m"]
 
 [ext_resource type="Script" uid="uid://d31s8isfsqird" path="res://addons/pandora/ui/components/properties/vector/vector_property.gd" id="1_jmmow"]
 
-[node name="Vector3Property" type="MarginContainer"]
+[node name="Vector3Property" type="MarginContainer" unique_id=44868745]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -12,5 +12,5 @@ script = ExtResource("1_jmmow")
 vector_type = 2
 type = "vector3"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="."]
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=2055959087]
 layout_mode = 2

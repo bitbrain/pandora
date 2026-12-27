@@ -29,7 +29,7 @@ var _icon_path: String
 var _category_id: String:
 	get():
 		if is_instance():
-			var original = Pandora.get_entity(_id)
+			var original = ScriptUtil.get_api().get_entity(_id)
 			if original:
 				return original._category_id
 			else:
@@ -625,7 +625,7 @@ func get_category() -> PandoraCategory:
 	_initialize_if_not_loaded()
 	if _category_id == null or _category_id == "":
 		return null
-	return Pandora.get_category(_category_id)
+	return ScriptUtil.get_api().get_category(_category_id)
 
 
 func get_index() -> int:
@@ -639,12 +639,12 @@ func is_category(category_id: String) -> bool:
 	if self._category_id == category_id:
 		return true
 	# find parent category with id
-	var category = Pandora.get_category(self._category_id)
+	var category = ScriptUtil.get_api().get_category(self._category_id)
 	var parent_id = category._category_id
 	while parent_id != "":
 		if parent_id == category_id:
 			return true
-		category = Pandora.get_category(parent_id)
+		category = ScriptUtil.get_api().get_category(parent_id)
 		parent_id = category._category_id
 	return false
 	
@@ -780,7 +780,7 @@ func _initialize_if_not_loaded() -> void:
 		# entity initialized already
 		return
 
-	var entity = Pandora.get_entity(_id) as PandoraEntity
+	var entity = ScriptUtil.get_api().get_entity(_id) as PandoraEntity
 	if entity == null:
 		# entity got removed
 		push_warning("Unable to initialize entity with id=" + _id + " from scene: got removed!")
@@ -800,7 +800,7 @@ func _initialize_if_not_loaded() -> void:
 func _get_instanced_from_entity() -> PandoraEntity:
 	if not is_instance():
 		return self
-	return Pandora.get_entity(self._id)
+	return ScriptUtil.get_api().get_entity(self._id)
 
 
 func _get_instanced_from_category() -> PandoraCategory:

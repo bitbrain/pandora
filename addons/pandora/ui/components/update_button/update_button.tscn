@@ -1,26 +1,26 @@
-[gd_scene load_steps=3 format=3 uid="uid://dy4xl20q2nq7q"]
+[gd_scene format=3 uid="uid://dy4xl20q2nq7q"]
 
 [ext_resource type="Script" uid="uid://sn8ptmm6u17a" path="res://addons/pandora/ui/components/update_button/update_button.gd" id="1_0iteh"]
 [ext_resource type="PackedScene" uid="uid://dtwiql0cpn5hu" path="res://addons/pandora/ui/components/updater/updater.tscn" id="2_lifbu"]
 
-[node name="UpdateButton" type="Button"]
+[node name="UpdateButton" type="Button" unique_id=1975466236]
 visible = false
 text = "Update"
 script = ExtResource("1_0iteh")
 
-[node name="HTTPRequest" type="HTTPRequest" parent="."]
+[node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=1695489289]
 unique_name_in_owner = true
 
-[node name="UpdaterWindow" type="AcceptDialog" parent="."]
+[node name="UpdaterWindow" type="AcceptDialog" parent="." unique_id=770746184]
 title = "Update Pandora"
 initial_position = 2
 size = Vector2i(600, 450)
 unresizable = true
 ok_button_text = "Close"
 
-[node name="UpdaterControl" parent="UpdaterWindow" instance=ExtResource("2_lifbu")]
+[node name="UpdaterControl" parent="UpdaterWindow" unique_id=968834083 instance=ExtResource("2_lifbu")]
 
-[node name="PostUpdateWindow" type="ConfirmationDialog" parent="."]
+[node name="PostUpdateWindow" type="ConfirmationDialog" parent="." unique_id=1597049581]
 title = "Pandora Updater"
 initial_position = 2
 size = Vector2i(343, 109)

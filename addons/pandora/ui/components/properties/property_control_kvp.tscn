@@ -1,67 +1,67 @@
-[gd_scene load_steps=5 format=3 uid="uid://tgaigoiiqvmc"]
+[gd_scene format=3 uid="uid://tgaigoiiqvmc"]
 
 [ext_resource type="Script" uid="uid://ba0d3chmbcm8i" path="res://addons/pandora/ui/components/properties/property_control_kvp.gd" id="1_1h35p"]
 [ext_resource type="Texture2D" uid="uid://bhcep67ihojnd" path="res://addons/pandora/icons/Reload.svg" id="2_718d2"]
 [ext_resource type="Texture2D" uid="uid://bfs83ic84umkv" path="res://addons/pandora/icons/nanoid.svg" id="3_1psa3"]
 [ext_resource type="Texture2D" uid="uid://b2s1ixfakdj1e" path="res://addons/pandora/icons/Remove.svg" id="4_2n76s"]
 
-[node name="PropertyControlKVP" type="PanelContainer"]
+[node name="PropertyControlKVP" type="PanelContainer" unique_id=1636380066]
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("1_1h35p")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="."]
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1950669572]
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer" unique_id=775579488]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Container" type="HBoxContainer" parent="HBoxContainer/HBoxContainer"]
+[node name="Container" type="HBoxContainer" parent="HBoxContainer/HBoxContainer" unique_id=140721569]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 2.0
 
-[node name="PropertyKey" type="LinkButton" parent="HBoxContainer/HBoxContainer/Container"]
+[node name="PropertyKey" type="LinkButton" parent="HBoxContainer/HBoxContainer/Container" unique_id=1123924596]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="PropertyKeyEdit" type="LineEdit" parent="HBoxContainer/HBoxContainer/Container"]
+[node name="PropertyKeyEdit" type="LineEdit" parent="HBoxContainer/HBoxContainer/Container" unique_id=1229070538]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer/HBoxContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer/HBoxContainer" unique_id=201419422]
 layout_mode = 2
 theme_override_constants/margin_right = -2
 
-[node name="ResetButton" type="Button" parent="HBoxContainer/HBoxContainer/MarginContainer"]
+[node name="ResetButton" type="Button" parent="HBoxContainer/HBoxContainer/MarginContainer" unique_id=1028241393]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 icon = ExtResource("2_718d2")
 
-[node name="PropertyValue" type="MarginContainer" parent="HBoxContainer"]
+[node name="PropertyValue" type="MarginContainer" parent="HBoxContainer" unique_id=1442852342]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="RegenerateIDButton" type="Button" parent="HBoxContainer"]
+[node name="RegenerateIDButton" type="Button" parent="HBoxContainer" unique_id=912503177]
 unique_name_in_owner = true
 layout_mode = 2
 disabled = true
 icon = ExtResource("3_1psa3")
 
-[node name="DeletePropertyButton" type="Button" parent="HBoxContainer"]
+[node name="DeletePropertyButton" type="Button" parent="HBoxContainer" unique_id=988203116]
 unique_name_in_owner = true
 layout_mode = 2
 disabled = true
 icon = ExtResource("4_2n76s")
 
-[node name="ConfirmationDialog" type="ConfirmationDialog" parent="."]
+[node name="ConfirmationDialog" type="ConfirmationDialog" parent="." unique_id=947499894]
 unique_name_in_owner = true
 title = "Delete confirmation"
 initial_position = 4

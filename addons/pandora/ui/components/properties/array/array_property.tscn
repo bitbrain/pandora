@@ -1,11 +1,11 @@
-[gd_scene load_steps=3 format=3 uid="uid://ckdfcxfes51ia"]
+[gd_scene format=3 uid="uid://ckdfcxfes51ia"]
 
 [ext_resource type="Script" uid="uid://btmowi7f4ffar" path="res://addons/pandora/ui/components/properties/array/array_property.gd" id="1_ku3y1"]
 [ext_resource type="PackedScene" uid="uid://cikbl461v071j" path="res://addons/pandora/ui/components/array_editor/array_editor.tscn" id="2_j8x1r"]
 
-[node name="ArrayProperty" type="MarginContainer"]
+[node name="ArrayProperty" type="MarginContainer" unique_id=604735499]
 script = ExtResource("1_ku3y1")
 type = "array"
 
-[node name="ArrayEditor" parent="." instance=ExtResource("2_j8x1r")]
+[node name="ArrayEditor" parent="." unique_id=1680541878 instance=ExtResource("2_j8x1r")]
 layout_mode = 2

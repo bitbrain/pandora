@@ -1,11 +1,11 @@
-[gd_scene load_steps=5 format=3 uid="uid://ceqq28yvnhs2e"]
+[gd_scene format=3 uid="uid://ceqq28yvnhs2e"]
 
 [ext_resource type="Script" uid="uid://d3wqprwajfpi3" path="res://addons/pandora/ui/components/entity_attributes/entity_attributes.gd" id="1_hnn1r"]
 [ext_resource type="PackedScene" uid="uid://dvoxop0o2mlfi" path="res://addons/pandora/ui/components/texture_picker/texture_picker.tscn" id="2_tv6yu"]
 [ext_resource type="PackedScene" uid="uid://bp0gaqyb10bns" path="res://addons/pandora/ui/components/script_picker/script_picker.tscn" id="3_e2peg"]
 [ext_resource type="PackedScene" uid="uid://cex30s5jawlql" path="res://addons/pandora/ui/components/color_picker/color_picker.tscn" id="3_o3ybf"]
 
-[node name="EntityAttributes" type="VBoxContainer"]
+[node name="EntityAttributes" type="VBoxContainer" unique_id=1491854416]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -15,72 +15,72 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("1_hnn1r")
 
-[node name="HSeparator" type="HSeparator" parent="."]
+[node name="HSeparator" type="HSeparator" parent="." unique_id=1548623892]
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="IconAttribute" type="HBoxContainer" parent="."]
+[node name="IconAttribute" type="HBoxContainer" parent="." unique_id=1295157264]
 layout_mode = 2
 
-[node name="IconLabel" type="Label" parent="IconAttribute"]
+[node name="IconLabel" type="Label" parent="IconAttribute" unique_id=1089952024]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Icon"
 
-[node name="TexturePicker" parent="IconAttribute" instance=ExtResource("2_tv6yu")]
+[node name="TexturePicker" parent="IconAttribute" unique_id=1346995059 instance=ExtResource("2_tv6yu")]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="ColorAttribute" type="HBoxContainer" parent="."]
+[node name="ColorAttribute" type="HBoxContainer" parent="." unique_id=1750256019]
 layout_mode = 2
 
-[node name="ColorLabel" type="Label" parent="ColorAttribute"]
+[node name="ColorLabel" type="Label" parent="ColorAttribute" unique_id=665433262]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Color"
 
-[node name="ColorPicker" parent="ColorAttribute" instance=ExtResource("3_o3ybf")]
+[node name="ColorPicker" parent="ColorAttribute" unique_id=1344992928 instance=ExtResource("3_o3ybf")]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="ScriptAttribute" type="HBoxContainer" parent="."]
+[node name="ScriptAttribute" type="HBoxContainer" parent="." unique_id=346020112]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="ScriptAttribute"]
+[node name="Label" type="Label" parent="ScriptAttribute" unique_id=932213674]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Script"
 
-[node name="ScriptPicker" parent="ScriptAttribute" instance=ExtResource("3_e2peg")]
+[node name="ScriptPicker" parent="ScriptAttribute" unique_id=944628577 instance=ExtResource("3_e2peg")]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="HSeparator2" type="HSeparator" parent="."]
+[node name="HSeparator2" type="HSeparator" parent="." unique_id=767099037]
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="IdGenerationAttribute" type="HBoxContainer" parent="."]
+[node name="IdGenerationAttribute" type="HBoxContainer" parent="." unique_id=532254388]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="IdGenerationAttribute"]
+[node name="Label" type="Label" parent="IdGenerationAttribute" unique_id=1165844585]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Generate ID Class"
 
-[node name="IdGenerationEnabled" type="CheckButton" parent="IdGenerationAttribute"]
+[node name="IdGenerationEnabled" type="CheckButton" parent="IdGenerationAttribute" unique_id=1815457878]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="IdClassNameAttribute" type="HBoxContainer" parent="."]
+[node name="IdClassNameAttribute" type="HBoxContainer" parent="." unique_id=2006009590]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="IdClassNameLabel" type="Label" parent="IdClassNameAttribute"]
+[node name="IdClassNameLabel" type="Label" parent="IdClassNameAttribute" unique_id=1318613217]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "ID Class Name"
 
-[node name="ClassNameEdit" type="LineEdit" parent="IdClassNameAttribute"]
+[node name="ClassNameEdit" type="LineEdit" parent="IdClassNameAttribute" unique_id=2080820778]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3

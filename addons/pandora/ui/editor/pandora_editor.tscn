@@ -1,4 +1,4 @@
-[gd_scene load_steps=26 format=3 uid="uid://0bxxjjroysub"]
+[gd_scene format=3 uid="uid://0bxxjjroysub"]
 
 [ext_resource type="Script" uid="uid://b4f7fhcompuon" path="res://addons/pandora/ui/editor/pandora_editor.gd" id="1_bowve"]
 [ext_resource type="Texture2D" uid="uid://dojpd3ptnta4m" path="res://addons/pandora/icons/Object.svg" id="2_aj8uc"]
@@ -49,7 +49,7 @@ _id = "54"
 script = ExtResource("13_wl01q")
 _id = "2"
 
-[node name="PandoraEditor" type="MarginContainer"]
+[node name="PandoraEditor" type="MarginContainer" unique_id=2048388283]
 clip_contents = true
 anchors_preset = 15
 anchor_right = 1.0
@@ -64,31 +64,31 @@ theme_override_constants/margin_right = 8
 theme_override_constants/margin_bottom = 8
 script = ExtResource("1_bowve")
 
-[node name="Contents" type="VBoxContainer" parent="."]
+[node name="Contents" type="VBoxContainer" parent="." unique_id=1286533195]
 clip_contents = true
 layout_mode = 2
 
-[node name="HeaderBar" type="HBoxContainer" parent="Contents"]
+[node name="HeaderBar" type="HBoxContainer" parent="Contents" unique_id=211355463]
 layout_mode = 2
 
-[node name="Actions" type="HBoxContainer" parent="Contents/HeaderBar"]
+[node name="Actions" type="HBoxContainer" parent="Contents/HeaderBar" unique_id=442969847]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="CreateCategoryButton" type="Button" parent="Contents/HeaderBar/Actions"]
+[node name="CreateCategoryButton" type="Button" parent="Contents/HeaderBar/Actions" unique_id=1122336075]
 unique_name_in_owner = true
-visible = false
 layout_mode = 2
 tooltip_text = "Create category"
 icon = ExtResource("3_ehaql")
 
-[node name="CreateEntityButton" type="Button" parent="Contents/HeaderBar/Actions"]
+[node name="CreateEntityButton" type="Button" parent="Contents/HeaderBar/Actions" unique_id=1119437494]
 unique_name_in_owner = true
 layout_mode = 2
 tooltip_text = "Create entity"
+disabled = true
 icon = ExtResource("2_aj8uc")
 
-[node name="RegenerateIDButton" type="Button" parent="Contents/HeaderBar/Actions"]
+[node name="RegenerateIDButton" type="Button" parent="Contents/HeaderBar/Actions" unique_id=1240536406]
 unique_name_in_owner = true
 layout_mode = 2
 tooltip_text = "Generate a new ID for selected entry.
@@ -96,166 +96,166 @@ Shift-click: generate new IDs for all entries."
 disabled = true
 icon = ExtResource("4_wy3he")
 
-[node name="DeleteButton" type="Button" parent="Contents/HeaderBar/Actions"]
+[node name="DeleteButton" type="Button" parent="Contents/HeaderBar/Actions" unique_id=159745498]
 unique_name_in_owner = true
 layout_mode = 2
 tooltip_text = "Delete selected entry"
 disabled = true
 icon = ExtResource("5_0e3qw")
 
-[node name="SaveButton" type="Button" parent="Contents/HeaderBar/Actions"]
+[node name="SaveButton" type="Button" parent="Contents/HeaderBar/Actions" unique_id=466955075]
 unique_name_in_owner = true
 layout_mode = 2
 tooltip_text = "Save current changes"
 icon = ExtResource("2_wcf01")
 
-[node name="ResetButton" type="Button" parent="Contents/HeaderBar/Actions"]
+[node name="ResetButton" type="Button" parent="Contents/HeaderBar/Actions" unique_id=1558643676]
 unique_name_in_owner = true
 layout_mode = 2
 tooltip_text = "Reset data"
 icon = ExtResource("5_qbvn0")
 
-[node name="ImportButton" type="Button" parent="Contents/HeaderBar/Actions"]
+[node name="ImportButton" type="Button" parent="Contents/HeaderBar/Actions" unique_id=143238576]
 unique_name_in_owner = true
 layout_mode = 2
 tooltip_text = "Import Data File"
 icon = ExtResource("8_wruey")
 
-[node name="SettingsButton" type="Button" parent="Contents/HeaderBar/Actions"]
+[node name="SettingsButton" type="Button" parent="Contents/HeaderBar/Actions" unique_id=1817815288]
 unique_name_in_owner = true
 layout_mode = 2
 tooltip_text = "Extensions Settings"
 icon = ExtResource("9_aw1n3")
 
-[node name="SaveLabel" parent="Contents/HeaderBar/Actions" instance=ExtResource("6_ftkgr")]
+[node name="SaveLabel" parent="Contents/HeaderBar/Actions" unique_id=1734321244 instance=ExtResource("6_ftkgr")]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 
-[node name="ProgressBar" parent="Contents/HeaderBar/Actions" instance=ExtResource("10_xf8wv")]
+[node name="ProgressBar" parent="Contents/HeaderBar/Actions" unique_id=734999608 instance=ExtResource("10_xf8wv")]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Links" type="HBoxContainer" parent="Contents/HeaderBar"]
+[node name="Links" type="HBoxContainer" parent="Contents/HeaderBar" unique_id=1593394176]
 layout_mode = 2
 size_flags_horizontal = 10
 theme_override_constants/separation = 15
 
-[node name="Learn" type="LinkButton" parent="Contents/HeaderBar/Links"]
+[node name="Learn" type="LinkButton" parent="Contents/HeaderBar/Links" unique_id=1603179232]
 layout_mode = 2
 size_flags_vertical = 4
 text = "Learn"
 underline = 1
 uri = "https://bitbra.in/pandora"
 
-[node name="Contribute" type="LinkButton" parent="Contents/HeaderBar/Links"]
+[node name="Contribute" type="LinkButton" parent="Contents/HeaderBar/Links" unique_id=223238588]
 layout_mode = 2
 size_flags_vertical = 4
 text = "Contribute"
 underline = 1
 uri = "https://github.com/bitbrain/pandora"
 
-[node name="ReportBug" type="LinkButton" parent="Contents/HeaderBar/Links"]
+[node name="ReportBug" type="LinkButton" parent="Contents/HeaderBar/Links" unique_id=1329435669]
 layout_mode = 2
 size_flags_vertical = 4
 text = "🐛 Report a bug!"
 underline = 1
 uri = "https://github.com/bitbrain/pandora/issues/new?assignees=&labels=%F0%9F%90%9B+bug&projects=&template=bug_report.md&title="
 
-[node name="Version" type="Label" parent="Contents/HeaderBar/Links"]
+[node name="Version" type="Label" parent="Contents/HeaderBar/Links" unique_id=465609865]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 1
 theme_override_colors/font_color = Color(1, 1, 1, 0.27451)
-text = "Pandora v1.0-alpha10-dev"
+text = "Pandora v1.0-alpha11-dev"
 horizontal_alignment = 2
 vertical_alignment = 1
 justification_flags = 0
 
-[node name="UpdateButton" parent="Contents/HeaderBar/Links" instance=ExtResource("11_cva2e")]
+[node name="UpdateButton" parent="Contents/HeaderBar/Links" unique_id=1219777747 instance=ExtResource("11_cva2e")]
 layout_mode = 2
 
-[node name="CategoryTabContainer" type="TabContainer" parent="Contents"]
+[node name="CategoryTabContainer" type="TabContainer" parent="Contents" unique_id=413801646]
 unique_name_in_owner = true
+visible = false
 layout_mode = 2
-current_tab = 0
 drag_to_rearrange_enabled = true
 metadata/root_categories = Array[ExtResource("12_yfrlk")]([SubResource("Resource_yfrlk"), SubResource("Resource_wl01q"), SubResource("Resource_6o74y"), SubResource("Resource_pb06q"), SubResource("Resource_38m4h"), SubResource("Resource_8gko7"), SubResource("Resource_8jxw7")])
 
-[node name="DataContent" type="HBoxContainer" parent="Contents"]
+[node name="DataContent" type="HBoxContainer" parent="Contents" unique_id=402172753]
 unique_name_in_owner = true
 clip_contents = true
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="HSplitContainer" type="HSplitContainer" parent="Contents/DataContent"]
+[node name="HSplitContainer" type="HSplitContainer" parent="Contents/DataContent" unique_id=1703567806]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="EntitySelection" type="VBoxContainer" parent="Contents/DataContent/HSplitContainer"]
+[node name="EntitySelection" type="VBoxContainer" parent="Contents/DataContent/HSplitContainer" unique_id=1476861604]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="EntitySearch" type="LineEdit" parent="Contents/DataContent/HSplitContainer/EntitySelection"]
+[node name="EntitySearch" type="LineEdit" parent="Contents/DataContent/HSplitContainer/EntitySelection" unique_id=1572288164]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 0
 placeholder_text = "Search..."
 right_icon = ExtResource("5_4i0xc")
 
-[node name="TreeScrollContainer" type="ScrollContainer" parent="Contents/DataContent/HSplitContainer/EntitySelection"]
+[node name="TreeScrollContainer" type="ScrollContainer" parent="Contents/DataContent/HSplitContainer/EntitySelection" unique_id=2080329250]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="EntityTree" parent="Contents/DataContent/HSplitContainer/EntitySelection/TreeScrollContainer" instance=ExtResource("3_4ayq8")]
+[node name="EntityTree" parent="Contents/DataContent/HSplitContainer/EntitySelection/TreeScrollContainer" unique_id=1896291700 instance=ExtResource("3_4ayq8")]
 unique_name_in_owner = true
 clip_contents = false
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="PropertyEditor" parent="Contents/DataContent/HSplitContainer" instance=ExtResource("3_8d8dx")]
+[node name="PropertyEditor" parent="Contents/DataContent/HSplitContainer" unique_id=1110395034 instance=ExtResource("3_8d8dx")]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_stretch_ratio = 4.0
 
-[node name="ErrorContent" type="CenterContainer" parent="Contents"]
+[node name="ErrorContent" type="CenterContainer" parent="Contents" unique_id=1941406902]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Contents/ErrorContent"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Contents/ErrorContent" unique_id=1939412410]
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="Contents/ErrorContent/VBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="Contents/ErrorContent/VBoxContainer" unique_id=1041461848]
 custom_minimum_size = Vector2(200, 200)
 layout_mode = 2
 texture = ExtResource("15_3jwvj")
 expand_mode = 3
 stretch_mode = 5
 
-[node name="ErrorCaption" type="Label" parent="Contents/ErrorContent/VBoxContainer"]
+[node name="ErrorCaption" type="Label" parent="Contents/ErrorContent/VBoxContainer" unique_id=844914094]
 layout_mode = 2
 theme_type_variation = &"HeaderLarge"
 text = "ERROR: UNABLE TO INITIALIZE ADDON!"
 horizontal_alignment = 1
 
-[node name="ErrorDescription" type="Label" parent="Contents/ErrorContent/VBoxContainer"]
+[node name="ErrorDescription" type="Label" parent="Contents/ErrorContent/VBoxContainer" unique_id=1769164174]
 layout_mode = 2
 theme_type_variation = &"HeaderSmall"
 text = "Check for GDScript errors and reload project."
 horizontal_alignment = 1
 
-[node name="ImportDialog" parent="." instance=ExtResource("15_umv0u")]
+[node name="ImportDialog" parent="." unique_id=1266125846 instance=ExtResource("15_umv0u")]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 
-[node name="SettingsDialog" parent="." instance=ExtResource("18_yfrlk")]
+[node name="SettingsDialog" parent="." unique_id=1661213808 instance=ExtResource("18_yfrlk")]
 unique_name_in_owner = true
 layout_mode = 2
 

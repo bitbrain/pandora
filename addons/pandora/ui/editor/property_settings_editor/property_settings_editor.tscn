@@ -1,13 +1,13 @@
-[gd_scene load_steps=2 format=3 uid="uid://c34sacps74dk3"]
+[gd_scene format=3 uid="uid://c34sacps74dk3"]
 
 [ext_resource type="Script" uid="uid://bp70tavbds3k8" path="res://addons/pandora/ui/editor/property_settings_editor/property_settings_editor.gd" id="1_drmqk"]
 
-[node name="PropertySettingsContainer" type="VBoxContainer"]
+[node name="PropertySettingsContainer" type="VBoxContainer" unique_id=226207766]
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("1_drmqk")
 
-[node name="InfoLabel" type="Label" parent="."]
+[node name="InfoLabel" type="Label" parent="." unique_id=491745374]
 layout_mode = 2
 size_flags_vertical = 3
 text = "Select an editable property
@@ -15,10 +15,10 @@ to see its configuration!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HeaderLabel" type="Label" parent="."]
+[node name="HeaderLabel" type="Label" parent="." unique_id=570716317]
 layout_mode = 2
 theme_type_variation = &"HeaderSmall"
 text = "Property Settings"
 
-[node name="PropertiesSettings" type="VBoxContainer" parent="."]
+[node name="PropertiesSettings" type="VBoxContainer" parent="." unique_id=477152043]
 layout_mode = 2
