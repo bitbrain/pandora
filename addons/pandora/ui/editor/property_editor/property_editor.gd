@@ -89,12 +89,17 @@ func _add_property_control(control: PandoraPropertyControl, property: PandoraPro
 	property_list.add_child(control_kvp)
 	control_kvp.property_key_edit.grab_focus()
 	control_kvp.original_property_selected.connect(property_settings_container.set_property)
+	control_kvp.property_moved.connect(_on_property_order_changed)
 	# First scroll to the control node and then apply an offset.
 	# It's important to wait a frame before scrolling as for the documentation.
 	if focus:
 		await get_tree().process_frame
 		scroll_container.ensure_control_visible(control_kvp)
 		scroll_container.scroll_vertical = scroll_container.scroll_vertical + 100
+
+
+func _on_property_order_changed() -> void:
+	set_entity(current_entity)
 
 
 func _generate_property_name(type: String, entity: PandoraEntity) -> String:
