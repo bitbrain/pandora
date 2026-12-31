@@ -264,6 +264,7 @@ func deserialize(data: Dictionary) -> PandoraEntity:
 
 # used for testing only and shutting down the addon
 func _clear() -> void:
+	ScriptUtil.clear_class_cache()
 	_entity_backend._clear()
 	_id_generator.clear()
 	_loaded = false
