@@ -2,10 +2,6 @@ extends Node
 
 const PandoraEntityScript = preload("res://addons/pandora/model/entity.gd")
 
-## In a running game: script path -> the class create_entity_from_script instantiates for it. Resolving a class
-## (load + two get_script_method_list() calls) costs far more than making the entity, and a project
-## usually asks for the same few category scripts once per entity when its data loads.
-## Not cached in the editor, where a script can change underneath.
 static var _class_cache: Dictionary = {}
 
 
@@ -17,13 +13,10 @@ static func create_entity_from_script(
 	return entity
 
 
-## Forgets all resolved classes, so the next create_entity_from_script() resolves them again.
 static func clear_class_cache() -> void:
 	_class_cache.clear()
 
 
-## The script to instantiate for path: the script itself when it is a valid PandoraEntity with the right
-## init_entity() signature, else PandoraEntity (with a warning).
 static func _resolve_class(path: String) -> GDScript:
 	var cache := not Engine.is_editor_hint()
 	if cache and _class_cache.has(path):
